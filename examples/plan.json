@@ -1,0 +1,9 @@
+{
+  "daily": 8000, "input": 1800, "output": 420, "cache_percent": 65, "budget": 750,
+  "rates": [
+    {"name":"Nova Small","input":0.4,"cached":0.1,"output":1.6},
+    {"name":"Atlas Flash","input":0.8,"cached":0.2,"output":3.6},
+    {"name":"Orion Max","input":2.5,"cached":0.5,"output":10},
+    {"name":"Vega Pro","input":1.2,"cached":0.3,"output":6}
+  ]
+}

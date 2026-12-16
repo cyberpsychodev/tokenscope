@@ -1,0 +1,31 @@
+[package]
+name = "tokenscope"
+version = "0.1.0"
+edition = "2021"
+description = "Compare LLM costs with editable rate cards, cache scenarios and monthly budget projections."
+license = "MIT"
+repository = "https://github.com/cyberpsychodev/tokenscope"
+default-run = "tokenscope"
+
+[features]
+default = ["desktop"]
+desktop = ["dep:eframe", "dep:rfd"]
+
+[[bin]]
+name = "tokenscope"
+path = "src/desktop.rs"
+required-features = ["desktop"]
+
+[[bin]]
+name = "tokenscope-cli"
+path = "src/cli.rs"
+
+[dependencies]
+serde_json = "1"
+eframe = { version = "0.31.1", optional = true, default-features = false, features = ["default_fonts", "glow", "x11", "wayland"] }
+rfd = { version = "0.15", optional = true }
+
+
+[profile.release]
+strip = true
+opt-level = 2
