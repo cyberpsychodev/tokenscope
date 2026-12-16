@@ -47,7 +47,7 @@ cargo test --locked
 ## Container
 
 ```sh
-docker run --rm ghcr.io/cyberpsychodev/tokenscope:v0.1.0
+docker run --rm ghcr.io/cyberpsychodev/tokenscope:v0.2.0
 ```
 
 The image runs the CLI on the bundled sample. Mount files read-only and pass the in-container path to analyze your own data.
@@ -57,3 +57,18 @@ The image runs the CLI on the bundled sample. Mount files read-only and pass the
 Include your OS, version and a small, sanitized reproduction when reporting a bug. Run `cargo fmt --check`, `cargo clippy --all-targets -- -D warnings` and `cargo test` before opening a pull request.
 
 [MIT license](LICENSE) · Built by [cyberpsychodev](https://github.com/cyberpsychodev)
+
+## v0.2.0 · Forecast · Rate studio
+
+Use the desktop tabs or launch directly with [`--analysis`](docs/analysis.png) / [`--tools`](docs/tools.png).
+
+1. Simulate changes in traffic
+2. Apply overhead or tax
+3. Project 360-day spend
+4. Calculate cost per 1,000 calls
+5. Compare cache savings
+6. Calculate daily budget capacity
+7. Export forecasts as TSV
+8. Snapshot and restore a plan in memory
+9. Add, clone and remove rate cards
+10. Filter out unaffordable cards
