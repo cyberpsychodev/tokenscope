@@ -10,7 +10,7 @@
 
 ![Estimate inference spend with the bundled sample](docs/preview.png)
 
-## Compare · v0.2.1
+## Compare · v0.2.2
 
 Choose two rate cards in **Compare**. Click a category card to isolate it, star the rows you care about and export a filtered CSV or Markdown report. Bars show magnitude within a row. The right column shows B minus A and percentage change relative to the absolute value of A.
 
@@ -60,7 +60,7 @@ cargo test --locked
 ## Container
 
 ```sh
-docker run --rm ghcr.io/cyberpsychodev/tokenscope:v0.2.1
+docker run --rm ghcr.io/cyberpsychodev/tokenscope:v0.2.2
 ```
 
 The image runs the CLI on the bundled sample. Mount files read-only and pass the in-container path to analyze your own data.
